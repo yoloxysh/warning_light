@@ -1,0 +1,164 @@
+{
+  "version": {
+    "major": 1,
+    "minor": 0
+  },
+  "main_interface": {
+    "floating_window": {
+      "is_enable": false
+    },
+    "widget_list": [
+      {
+        "widget_index": 0,
+        "widget_type": "switch",
+        "widget_name": "总开关",
+        "icon_file_set": {
+          "icon_file_name_selected": "LED_ON.png",
+          "icon_file_name_unselected": "LED_OFF.png"
+        }
+      },
+      {
+        "widget_index": 1,
+        "widget_type": "list",
+        "widget_name": "Light Mode",
+        "icon_file_set": {
+          "icon_file_name_selected": "mod.png",
+          "icon_file_name_unselected": "mod.png"
+        },
+        "list_item": [
+          {
+            "item_name": "常亮",
+            "icon_file_set": {
+              "icon_file_name_selected": "Steady_On.png",
+              "icon_file_name_unselected": "Steady_On.png"
+            }
+          },
+          {
+            "item_name": "闪烁",
+            "icon_file_set": {
+              "icon_file_name_selected": "Blink.png",
+              "icon_file_name_unselected": "Blink.png"
+            }
+          },
+          {
+            "item_name": "呼吸",
+            "icon_file_set": {
+              "icon_file_name_selected": "Breath.png",
+              "icon_file_name_unselected": "Breath.png"
+            }
+          },
+          {
+            "item_name": "流水",
+            "icon_file_set": {
+              "icon_file_name_selected": "Flow.png",
+              "icon_file_name_unselected": "Flow.png"
+            }
+          },
+          {
+            "item_name": "警告",
+            "icon_file_set": {
+              "icon_file_name_selected": "Warning.png",
+              "icon_file_name_unselected": "Warning.png"
+            }
+          }
+        ]
+      },
+      {
+        "widget_index": 2,
+        "widget_type": "scale",
+        "widget_name": "Brightness",
+        "icon_file_set": {
+          "icon_file_name_selected": "Light.png",
+          "icon_file_name_unselected": "Light.png"
+        },
+        "max_value": 100,
+        "min_value": 0
+      },
+      {
+        "widget_index": 3,
+        "widget_type": "list",
+        "widget_name": "Color",
+        "icon_file_set": {
+          "icon_file_name_selected": "icon_switch_select (2).png",
+          "icon_file_name_unselected": "icon_switch_select (2).png"
+        },
+        "list_item": [
+          {
+            "item_name": "红",
+            "icon_file_set": {
+              "icon_file_name_selected": "red.png",
+              "icon_file_name_unselected": "red.png"
+            }
+          },
+          {
+            "item_name": "绿",
+            "icon_file_set": {
+              "icon_file_name_selected": "green.png",
+              "icon_file_name_unselected": "green.png"
+            }
+          },
+          {
+            "item_name": "蓝",
+            "icon_file_set": {
+              "icon_file_name_selected": "blue.png",
+              "icon_file_name_unselected": "blue.png"
+            }
+          },
+          {
+            "item_name": "黄",
+            "icon_file_set": {
+              "icon_file_name_selected": "yello.png",
+              "icon_file_name_unselected": "yello.png"
+            }
+          },
+          {
+            "item_name": "紫",
+            "icon_file_set": {
+              "icon_file_name_selected": "purple.png",
+              "icon_file_name_unselected": "purple.png"
+            }
+          },
+          {
+            "item_name": "青",
+            "icon_file_set": {
+              "icon_file_name_selected": "cyan.png",
+              "icon_file_name_unselected": "cyan.png"
+            }
+          },
+          {
+            "item_name": "白",
+            "icon_file_set": {
+              "icon_file_name_selected": "white.png",
+              "icon_file_name_unselected": "white.png"
+            }
+          },
+          {
+            "item_name": "橙",
+            "icon_file_set": {
+              "icon_file_name_selected": "orange.png",
+              "icon_file_name_unselected": "orange.png"
+            }
+          }
+        ]
+      },
+      {
+        "widget_index": 4,
+        "widget_type": "switch",
+        "widget_name": "UART Toggle",
+        "icon_file_set": {
+          "icon_file_name_selected": "usart_on.png",
+          "icon_file_name_unselected": "usart_off.png"
+        }
+      },
+      {
+        "widget_index": 5,
+        "widget_type": "switch",
+        "widget_name": "Power Toggle",
+        "icon_file_set": {
+          "icon_file_name_selected": "power_on.png",
+          "icon_file_name_unselected": "power_off.png"
+        }
+      }
+    ]
+  }
+}
